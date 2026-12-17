@@ -1,1 +1,115 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1498" height="646" viewBox="0 0 1498 646" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="749.0" y="48" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">Диаграмма Ганта — изготовление недоступных деталей авто (09.12.2026–18.12.2026)</text>
+<text x="749.0" y="70" text-anchor="middle" font-size="13" fill="#6b7280">Команда проекта (Московский Политех) • Преподаватель: Бригида В.С.</text>
+<rect x="24" y="92" width="590" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="36" y="125" font-size="13" font-weight="bold" fill="#374151">Задача</text>
+<text x="306" y="125" font-size="13" font-weight="bold" fill="#374151">Роль</text>
+<line x1="284" y1="92" x2="284" y2="484" stroke="#e5e7eb" stroke-width="1"/>
+<text x="466" y="125" font-size="13" font-weight="bold" fill="#374151">Ответственный</text>
+<line x1="454" y1="92" x2="454" y2="484" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="614" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="657" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">09.12</text>
+<text x="657" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Ср</text>
+<rect x="700" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="743" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">10.12</text>
+<text x="743" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Чт</text>
+<rect x="786" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="829" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">11.12</text>
+<text x="829" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Пт</text>
+<rect x="872" y="92" width="86" height="56" fill="#e5e7eb" stroke="#d1d5db"/>
+<text x="915" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">12.12</text>
+<text x="915" y="134" text-anchor="middle" font-size="11" fill="#b91c1c">Сб</text>
+<rect x="958" y="92" width="86" height="56" fill="#e5e7eb" stroke="#d1d5db"/>
+<text x="1001" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">13.12</text>
+<text x="1001" y="134" text-anchor="middle" font-size="11" fill="#b91c1c">Вс</text>
+<rect x="1044" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1087" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">14.12</text>
+<text x="1087" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Пн</text>
+<rect x="1130" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1173" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">15.12</text>
+<text x="1173" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Вт</text>
+<rect x="1216" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1259" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">16.12</text>
+<text x="1259" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Ср</text>
+<rect x="1302" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1345" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">17.12</text>
+<text x="1345" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Чт</text>
+<rect x="1388" y="92" width="86" height="56" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1431" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">18.12</text>
+<text x="1431" y="134" text-anchor="middle" font-size="11" fill="#6b7280">Пт</text>
+<rect x="24" y="148" width="590" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="36" y="174" font-size="13" fill="#111827">Исследование проблемы и ЦА</text>
+<text x="306" y="174" font-size="12" fill="#4b5563">Работа с ЦА</text>
+<text x="466" y="174" font-size="12" fill="#374151">Басманов К.А.</text>
+<rect x="614" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="700" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="786" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="872" y="148" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="148" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1130" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1216" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1302" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1388" y="148" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="618.0" y="157.24" width="250.0" height="23.52" rx="6" ry="6" fill="#4E79A7" stroke="#00000022" stroke-width="1"/>
+<text x="743.0" y="173.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">3 дн.</text>
+<rect x="24" y="190" width="590" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<text x="36" y="216" font-size="13" fill="#111827">Маркетинг и стейкхолдеры</text>
+<text x="306" y="216" font-size="12" fill="#4b5563">Маркетинг</text>
+<text x="466" y="216" font-size="12" fill="#374151">Гибадуллин В.О.</text>
+<rect x="614" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="700" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="786" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="872" y="190" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="190" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1130" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1216" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1302" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1388" y="190" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<rect x="704.0" y="199.24" width="250.0" height="23.52" rx="6" ry="6" fill="#F28E2B" stroke="#00000022" stroke-width="1"/>
+<text x="829.0" y="215.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">3 дн.</text>
+<rect x="24" y="232" width="590" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="36" y="258" font-size="13" fill="#111827">Реверс-инжиниринг и 3D-модель</text>
+<text x="306" y="258" font-size="12" fill="#4b5563">Реверс-инжиниринг</text>
+<text x="466" y="258" font-size="12" fill="#374151">Баранов Д.А.</text>
+<rect x="614" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="700" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="786" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="872" y="232" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="232" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1130" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1216" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1302" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1388" y="232" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="704.0" y="241.24" width="336.0" height="23.52" rx="6" ry="6" fill="#59A14F" stroke="#00000022" stroke-width="1"/>
+<text x="872.0" y="257.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">4 дн.</text>
+<rect x="24" y="274" width="590" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<text x="36" y="300" font-size="13" fill="#111827">Фин. расчёт и пар. инжиниринг</text>
+<text x="306" y="300" font-size="12" fill="#4b5563">Фин. расчёт</text>
+<text x="466" y="300" font-size="12" fill="#374151">Борщ Д.К.</text>
+<rect x="614" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="700" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="786" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="872" y="274" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="274" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1130" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1216" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1302" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1388" y="274" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<rect x="876.0" y="283.24" width="336.0" height="23.52" rx="6" ry="6" fill="#76B7B2" stroke="#00000022" stroke-width="1"/>
+<text x="1044.0" y="299.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">4 дн.</text>
+<rect x="24" y="316" width="590" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="36" y="342" font-size="13" fill="#111827">FDM-печать и испытания (MVP)</text>
+<text x="306" y="342" font-size="12" fill="#4b5563">3D-печать</text>
+<text x="466" y="342" font-size="12" fill="#374151">Баранов Д.А.</text>
+<rect x="614" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="700" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="786" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="872" y="316" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="316" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1130" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1216" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1302" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1388" y="316" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="1048.0" y="325.24" width="250.0" height="23.52" rx="6" ry="6" fill="#E15759" stroke="#00000022" stroke-width="1"/>
+<text x="1173.0" y="341.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">3 дн.</text>
+<rect x="24" y="358" width="590" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<text x="36" y="384" font-size="13" fill="#111827">Техническая документация</text>
+<text x="306" y="384" font-size="12" fill="#4b5563">Технический писатель</text>
+<text x="466" y="384" font-size="12" fill="#374151">Мамедов О.В.</text>
+<rect x="614" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="700" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="786" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="872" y="358" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="358" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1130" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1216" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1302" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1388" y="358" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<rect x="1134.0" y="367.24" width="250.0" height="23.52" rx="6" ry="6" fill="#B07AA1" stroke="#00000022" stroke-width="1"/>
+<text x="1259.0" y="383.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">3 дн.</text>
+<rect x="24" y="400" width="590" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="36" y="426" font-size="13" fill="#111827">Управление проектом и отчёт</text>
+<text x="306" y="426" font-size="12" fill="#4b5563">Руководство</text>
+<text x="466" y="426" font-size="12" fill="#374151">Лымар Н.А.</text>
+<rect x="614" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="700" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="786" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="872" y="400" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="400" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1130" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1216" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1302" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/><rect x="1388" y="400" width="86" height="42" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="618.0" y="409.24" width="766.0" height="23.52" rx="6" ry="6" fill="#9C755F" stroke="#00000022" stroke-width="1"/>
+<text x="1001.0" y="425.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">9 дн.</text>
+<rect x="24" y="442" width="590" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<text x="36" y="468" font-size="13" fill="#111827">Презентация проекта (защита)</text>
+<text x="306" y="468" font-size="12" fill="#4b5563">Руководство</text>
+<text x="466" y="468" font-size="12" fill="#374151">Лымар Н.А.</text>
+<rect x="614" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="700" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="786" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="872" y="442" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="958" y="442" width="86" height="42" fill="#f3f4f6" stroke="#e5e7eb"/><rect x="1044" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1130" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1216" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1302" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/><rect x="1388" y="442" width="86" height="42" fill="#fafafa" stroke="#e5e7eb"/>
+<rect x="1392.0" y="451.24" width="78.0" height="23.52" rx="6" ry="6" fill="#EDC948" stroke="#00000022" stroke-width="1"/>
+<text x="1431.0" y="467.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111827">1 дн.</text>
+<line x1="614" y1="92" x2="614" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="700" y1="92" x2="700" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="786" y1="92" x2="786" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="872" y1="92" x2="872" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="958" y1="92" x2="958" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1044" y1="92" x2="1044" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1130" y1="92" x2="1130" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1216" y1="92" x2="1216" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1302" y1="92" x2="1302" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1388" y1="92" x2="1388" y2="484" stroke="#d1d5db" stroke-width="1"/><line x1="1474" y1="92" x2="1474" y2="484" stroke="#d1d5db" stroke-width="1"/>
+<text x="24" y="512" font-size="13" font-weight="bold" fill="#374151">Условные обозначения:</text>
+<rect x="24" y="521" width="16" height="16" rx="3" fill="#4E79A7" stroke="#00000022"/>
+<text x="48" y="534" font-size="12" fill="#374151">Исследование проблемы и ЦА — Басманов К.А.</text>
+<rect x="749.0" y="521" width="16" height="16" rx="3" fill="#F28E2B" stroke="#00000022"/>
+<text x="773.0" y="534" font-size="12" fill="#374151">Маркетинг и стейкхолдеры — Гибадуллин В.О.</text>
+<rect x="24" y="547" width="16" height="16" rx="3" fill="#59A14F" stroke="#00000022"/>
+<text x="48" y="560" font-size="12" fill="#374151">Реверс-инжиниринг и 3D-модель — Баранов Д.А.</text>
+<rect x="749.0" y="547" width="16" height="16" rx="3" fill="#76B7B2" stroke="#00000022"/>
+<text x="773.0" y="560" font-size="12" fill="#374151">Фин. расчёт и пар. инжиниринг — Борщ Д.К.</text>
+<rect x="24" y="573" width="16" height="16" rx="3" fill="#E15759" stroke="#00000022"/>
+<text x="48" y="586" font-size="12" fill="#374151">FDM-печать и испытания (MVP) — Баранов Д.А.</text>
+<rect x="749.0" y="573" width="16" height="16" rx="3" fill="#B07AA1" stroke="#00000022"/>
+<text x="773.0" y="586" font-size="12" fill="#374151">Техническая документация — Мамедов О.В.</text>
+<rect x="24" y="599" width="16" height="16" rx="3" fill="#9C755F" stroke="#00000022"/>
+<text x="48" y="612" font-size="12" fill="#374151">Управление проектом и отчёт — Лымар Н.А.</text>
+<rect x="749.0" y="599" width="16" height="16" rx="3" fill="#EDC948" stroke="#00000022"/>
+<text x="773.0" y="612" font-size="12" fill="#374151">Презентация проекта (защита) — Лымар Н.А.</text>
+</svg>
