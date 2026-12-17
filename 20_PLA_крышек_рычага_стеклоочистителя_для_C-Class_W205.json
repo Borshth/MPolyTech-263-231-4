@@ -1,0 +1,71 @@
+{
+  "type": "product_cost_calc",
+  "version": 2,
+  "name": "20 PLA крышек рычага стеклоочистителя для C-Class W205",
+  "data": {
+    "materials": [
+      {
+        "name": "Филамент PLA",
+        "cost": "2000",
+        "qty": "0.63",
+        "link": "https://www.ozon.ru/product/pla-plastik-dlya-3d-printera-isanmate-pla-carbon-fiber-blue-s-effektom-uglerodnogo-volokna-3127432369/?_bctx=CAQQ-tnXAQ&at=1nau1MPqsEsXDkZiWS0R-axSXQk0qH1x&hs=1&sh=WGUcrSOqiw"
+      },
+      {
+        "name": "Наждакчные листы",
+        "cost": "40",
+        "qty": "4",
+        "link": ""
+      },
+      {
+        "name": "Грунт",
+        "cost": "320",
+        "qty": "1",
+        "link": ""
+      },
+      {
+        "name": "Лак",
+        "cost": "320",
+        "qty": "1",
+        "link": ""
+      }
+    ],
+    "equipment": [
+      {
+        "name": "3D принтер QiDi Q2",
+        "hours": "20",
+        "power": "0.650",
+        "price": "48900",
+        "lifetime": "10000"
+      },
+      {
+        "name": "Сушилка Tuvio TFD02",
+        "hours": "10",
+        "power": "0.45",
+        "price": "5490",
+        "lifetime": "1000"
+      }
+    ],
+    "workers": [
+      {
+        "name": "Реверс-инженер",
+        "hours": "1",
+        "rate": "2000"
+      },
+      {
+        "name": "Шлифований",
+        "hours": "10",
+        "rate": "300"
+      },
+      {
+        "name": "Покраска",
+        "hours": "5",
+        "rate": "300"
+      }
+    ],
+    "elec_kwh": "2",
+    "elec_price": "13",
+    "overhead": "2500",
+    "defect": "0",
+    "batch": "10"
+  }
+}
